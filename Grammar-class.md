@@ -25,14 +25,11 @@ export declare class Grammar {
       writeFile?: (file: string, output: string) => void): void;
 
     protected createParser(options: CompilerOptions): Parser;
-    protected createBinder(
-      options: CompilerOptions, 
+    protected createBinder(options: CompilerOptions, 
       bindings: BindingTable): Binder;
-    protected createChecker(
-      options: CompilerOptions, 
+    protected createChecker(options: CompilerOptions, 
       bindings: BindingTable): Checker;
-    protected createEmitter(
-      options: CompilerOptions, 
+    protected createEmitter(options: CompilerOptions, 
       resolver: Resolver): Emitter;
     protected readFile(file: string): string;
 }
