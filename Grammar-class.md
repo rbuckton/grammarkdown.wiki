@@ -37,9 +37,9 @@ export declare class Grammar {
 
 ## Usage
 ```ts
-import { Grammar, EmitFormat } from "grammarkdown";
+import { Grammar } from "grammarkdown";
 
-let g = new Grammar(["input.grammar"], { format: EmitFormat.markdown, out: "output.md" });
+let g = new Grammar(["input.grammar"], { out: "output.md" });
 g.emit();
 ```
 
