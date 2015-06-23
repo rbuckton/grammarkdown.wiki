@@ -4,6 +4,7 @@
 ```ts
 export declare class Scanner {
   constructor(filename: string, text: string, diagnostics: DiagnosticMessages);
+
   public getPos(): number;
   public getLen(): number;
   public getStartPos(): number;
