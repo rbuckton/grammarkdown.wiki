@@ -4,9 +4,7 @@ A container for a syntactic grammar.
 ## Syntax
 ```ts
 export declare class Grammar {
-    constructor(
-      rootNames: string[], 
-      options?: CompilerOptions, 
+    constructor(rootNames: string[], options?: CompilerOptions, 
       readFile?: (file: string) => string);
 
     public get rootFiles(): SourceFile[];
