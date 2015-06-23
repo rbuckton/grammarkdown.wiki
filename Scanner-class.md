@@ -1,5 +1,3 @@
-# Scanner Class
-
 ## Syntax
 ```ts
 export declare class Scanner {
