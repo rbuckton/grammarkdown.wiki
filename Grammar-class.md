@@ -4,7 +4,10 @@ A container for a syntactic grammar.
 ## Syntax
 ```ts
 export declare class Grammar {
-    constructor(rootNames: string[], options?: CompilerOptions, readFile?: (file: string) => string);
+    constructor(
+      rootNames: string[], 
+      options?: CompilerOptions, 
+      readFile?: (file: string) => string);
 
     public get rootFiles(): SourceFile[];
     public get sourceFiles(): SourceFile[];
@@ -19,7 +22,9 @@ export declare class Grammar {
     public getSourceFile(file: string): SourceFile;
     public bind(sourceFile?: SourceFile): void;
     public check(sourceFile?: SourceFile): void;
-    public emit(sourceFile?: SourceFile, writeFile?: (file: string, output: string) => void): void;
+    public emit(
+      sourceFile?: SourceFile, 
+      writeFile?: (file: string, output: string) => void): void;
 
     protected createParser(options: CompilerOptions): Parser;
     protected createBinder(options: CompilerOptions, bindings: BindingTable): Binder;
